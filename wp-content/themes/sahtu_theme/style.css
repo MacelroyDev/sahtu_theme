@@ -1,0 +1,19 @@
+/*
+Theme Name: Sahtu Site Theme
+Theme URI:
+Author: Macelroy
+Author URI:
+Description: Custom lightweight theme for a basic informational company site. Built from scratch (no framework) -- plain PHP templates + hand-written CSS/JS.
+Version: 0.1.0
+Requires at least: 6.4
+Requires PHP: 7.4
+Tested up to: 6.5
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: sahtu-site
+
+WordPress requires this file to exist with this header comment block so it
+can identify the theme. Do NOT put your actual CSS here -- that lives in
+assets/css/main.css and is loaded via functions.php. Keeping this file to
+just the header avoids a giant file WP regenerates/caches oddly.
+*/

@@ -1,0 +1,15 @@
+# Ignore everything at the WP root except our theme.
+/*
+!/.gitignore
+!/wp-content
+/wp-content/*
+!/wp-content/themes
+/wp-content/themes/*
+!/wp-content/themes/sahtu_theme
+/wp-content/themes/sahtu_theme/.git-theme-backup
+
+# Misc
+.DS_Store
+node_modules/
+*.log
+CLAUDE.local.md
